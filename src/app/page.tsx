@@ -67,12 +67,13 @@ export default function Home() {
         </Container>
       </div>
 
-      {/* Hero / Company Overview */}
+      {/* Hero / Company Overview - 2-col layout like manhom.com */}
       <section id="overview" className="bg-white py-12 md:py-16">
         <Container>
-          <div className="grid lg:grid-cols-3 gap-8">
-            {/* Main Info */}
-            <div className="lg:col-span-2 space-y-6">
+          <div className="grid lg:grid-cols-4 gap-8">
+            {/* Main Content - 75% width */}
+            <div className="lg:col-span-3 space-y-6">
+              {/* Company Header */}
               <div>
                 <h2 className="text-2xl md:text-3xl font-bold text-black mb-4">{CONFIG.brand.name}</h2>
                 <p className="text-gray-600 leading-relaxed mb-4">{CONFIG.brand.description}</p>
@@ -83,6 +84,23 @@ export default function Home() {
                 </div>
               </div>
 
+              {/* General Info Accordion - like manhom */}
+              <details className="group card border border-gray-200 bg-gray-50">
+                <summary className="flex items-center justify-between p-5 cursor-pointer list-none bg-white border-b border-gray-200">
+                  <h3 className="font-semibold text-black pr-4 flex items-center gap-2">
+                    <ChevronRight className="w-5 h-5 text-gray-400 transition-transform group-open:rotate-90 flex-shrink-0" />
+                    معلومات عامة
+                  </h3>
+                  <span className="text-sm text-gray-500 flex-shrink-0">معلومات مضافة من الشركة</span>
+                </summary>
+                <div className="px-5 pb-5 text-gray-600 leading-relaxed animate-slide-down">
+                  <p className="mb-4">{CONFIG.brand.description}</p>
+                  <p className="mb-4">فريقنا بيجمع بين الخبرة الاستراتيجية والإبداع في صناعة المحتوى، وبنستخدم أحدث الأدوات والتقنيات في الإعلانات المدفوعة والتحليلات. بنفهم السوق المصري والعربي كويس، وبنعرف إزاي نخلي علامتك تبرز في زحمة المنافسة.</p>
+                  <p>من إدارة الحسابات اليومية لحملات الوصول الضخمة، من صناعة ريلز وفيديوهات تيك توك لتوثيق الحسابات بالشارة الزرقاء - بنغطي كل احتياجاتك الرقمية تحت سقف واحد.</p>
+                </div>
+              </details>
+
+              {/* Contact Info */}
               <div className="border-t border-gray-200 pt-6">
                 <h3 className="text-lg font-semibold text-black mb-4">معلومات التواصل</h3>
                 <div className="grid sm:grid-cols-2 gap-4">
@@ -125,6 +143,7 @@ export default function Home() {
                 </div>
               </div>
 
+              {/* Company Links */}
               <div className="border-t border-gray-200 pt-6">
                 <h3 className="text-lg font-semibold text-black mb-4">روابط الشركة</h3>
                 <div className="flex flex-wrap gap-3">
@@ -152,9 +171,10 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Sidebar - Quick Actions & Stats */}
-            <div className="space-y-6">
-              <div className="bg-black text-white rounded-xl p-6">
+            {/* Sidebar - 25% width - Quick Actions, Stats, Categories */}
+            <div className="lg:col-span-1 space-y-6">
+              {/* Quick Contact Actions */}
+              <div className="bg-black text-white rounded-xl p-6 sticky top-24">
                 <h3 className="font-semibold text-lg mb-4">تواصل معانا دلوقتي</h3>
                 <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="block w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-4 rounded-lg text-center mb-3 transition-colors flex items-center justify-center gap-2">
                   <MessageSquare className="w-5 h-5" />
@@ -170,7 +190,8 @@ export default function Home() {
                 </a>
               </div>
 
-              <div className="bg-white border border-gray-200 rounded-xl p-6">
+              {/* Stats */}
+              <div className="bg-white border border-gray-200 rounded-xl p-6 sticky top-24" style={{top: '200px'}}>
                 <h3 className="font-semibold text-lg text-black mb-4">أرقام بتتكلم عنا</h3>
                 <div className="space-y-4">
                   {[
@@ -187,7 +208,8 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="bg-white border border-gray-200 rounded-xl p-6">
+              {/* Categories */}
+              <div className="bg-white border border-gray-200 rounded-xl p-6 sticky top-24" style={{top: '420px'}}>
                 <h3 className="font-semibold text-lg text-black mb-4">التصنيف</h3>
                 <div className="flex flex-wrap gap-2">
                   <span className="px-3 py-1 bg-gray-100 text-gray-700 rounded-full text-sm">تسويق إلكتروني</span>
@@ -212,8 +234,8 @@ export default function Home() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {CONFIG.services.map((service, index) => (
-              <motion.div key={service.id} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-50px' }} transition={{ delay: index * 0.1 }}>
-                <Card className="h-full border border-gray-200 hover:shadow-lg transition-shadow">
+              <motion.div key={service.id} initial={{ opacity: 1, y: 0 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-50px' }} transition={{ delay: index * 0.1 }}>
+                <Card className="h-full border border-gray-200 hover:shadow-lg transition-shadow border-l-4 border-l-black">
                   <CardHeader>
                     <div className="w-12 h-12 rounded-xl bg-gray-100 flex items-center justify-center mb-4">
                       {(() => {
@@ -233,9 +255,15 @@ export default function Home() {
                         </li>
                       ))}
                     </ul>
-                    <Button variant="outline" className="w-full mt-4" onClick={() => window.open(whatsappUrl, '_blank')}>
+                    <a
+                      href={whatsappUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-outline w-full mt-4 flex items-center justify-center gap-2"
+                    >
                       اطلب الخدمة
-                    </Button>
+                      <ArrowRight className="w-4 h-4" />
+                    </a>
                   </CardContent>
                 </Card>
               </motion.div>
@@ -268,7 +296,7 @@ export default function Home() {
                 { icon: 'Award', title: 'جوائز وتكريمات', value: '5+' },
                 { icon: 'TrendingUp', title: 'نسبة نجاح', value: '98%' },
               ].map((stat, index) => (
-                <motion.div key={stat.title} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.1 }}>
+                <motion.div key={stat.title} initial={{ opacity: 1, y: 0 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.1 }}>
                   <Card className="border border-gray-200">
                     <CardContent className="p-6 text-center">
                       <div className="w-12 h-12 rounded-xl bg-gray-100 flex items-center justify-center mx-auto mb-3">
@@ -298,7 +326,7 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-6">
             {CONFIG.team.map((member, index) => (
-              <motion.div key={member.name} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.1 }}>
+              <motion.div key={member.name} initial={{ opacity: 1, y: 0 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.1 }}>
                 <Card className="border border-gray-200 text-center">
                   <CardHeader>
                     <div className="w-24 h-24 rounded-full bg-gray-100 mx-auto mb-4 flex items-center justify-center">
@@ -327,7 +355,7 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-6">
             {CONFIG.testimonials.map((testimonial, index) => (
-              <motion.div key={index} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.1 }}>
+              <motion.div key={index} initial={{ opacity: 1, y: 0 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.1 }}>
                 <Card className="h-full border border-gray-200">
                   <CardContent className="pt-6">
                     <div className="flex gap-1 mb-4">
@@ -363,7 +391,7 @@ export default function Home() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {CONFIG.clients.map((client, index) => (
-              <motion.div key={index} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.08 }}>
+              <motion.div key={index} initial={{ opacity: 1, y: 0 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.08 }}>
                 <Card className="border border-gray-200 hover:shadow-md transition-shadow">
                   <CardContent className="p-6 text-center">
                     <Building2 className="w-12 h-12 text-gray-300 mx-auto mb-3" />
@@ -390,7 +418,7 @@ export default function Home() {
               { q: 'بتاخدوا فلوس مقدماً؟', a: 'بناخد 50% مقدماً والباقي عند التسليم أو حسب الاتفاق في العقد.' },
               { q: 'في عقود طويلة الأمد؟', a: 'بنفضل الشراكات الطويلة، بس بنبدأ بمشروع تجريبي لنتأكد من التوافق.' },
             ]).map((faq, index) => (
-              <motion.div key={index} initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.05 }}>
+              <motion.div key={index} initial={{ opacity: 1, y: 0 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * 0.05 }}>
                 <details className="group card border border-gray-200">
                   <summary className="flex items-center justify-between p-5 cursor-pointer list-none">
                     <h3 className="font-semibold text-black pr-4">{faq.q}</h3>

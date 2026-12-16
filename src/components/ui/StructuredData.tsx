@@ -3,16 +3,17 @@
 import { CONFIG } from '@/lib/config';
 
 export function StructuredData() {
-  const siteUrl = 'https://seragmedia.com';
-  
+  // Use the actual deployed URL for structured data
+  const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://serag-media.vercel.app';
+
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name: CONFIG.brand.name,
     description: CONFIG.brand.description,
     url: siteUrl,
-    logo: `${siteUrl}/logo.png`,
-    image: `${siteUrl}/og-image.png`,
+    logo: `${siteUrl}/favicon.svg`,
+    image: `${siteUrl}/og-image.svg`,
     telephone: CONFIG.contact.phone,
     email: CONFIG.contact.email,
     address: {
