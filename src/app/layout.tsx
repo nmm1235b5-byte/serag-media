@@ -3,21 +3,19 @@ import type { Metadata, Viewport } from 'next';
 import { Header } from '@/components/ui/Header';
 import { Footer } from '@/components/ui/Footer';
 import { StructuredData } from '@/components/ui/StructuredData';
-
-// Use actual deployed URL for production, fallback for development
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://serag-media.vercel.app';
+import { CONFIG } from '@/lib/config';
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(CONFIG.domain),
   title: {
-    default: 'SERAG MEDIA — إدارة إعلام احترافية في مصر',
-    template: '%s | SERAG MEDIA',
+    default: CONFIG.brand.name,
+    template: CONFIG.seo.titleTemplate,
   },
-  description: 'شركة SERAG MEDIA المصرية المتخصصة في إدارة السوشيال ميديا، صناعة المحتوى، الإعلانات المدفوعة، توثيق تيك توك، وزيادة الوصول والانتشار. بخبرة 8+ سنوات و50+ عميل.',
-  keywords: ['سوشيال ميديا', 'إدارة حسابات', 'صناعة محتوى', 'تيك توك', 'انستغرام', 'تسويق رقمي', 'إعلانات فيسبوك', 'توثيق حسابات', 'سيراج ميديا', 'SERAG MEDIA', 'مصر'],
-  authors: [{ name: 'SERAG MEDIA' }],
-  creator: 'SERAG MEDIA',
-  publisher: 'SERAG MEDIA',
+  description: CONFIG.seo.description,
+  keywords: CONFIG.brand.name.split(' ').concat(['سيراج ميديا', 'SERAG MEDIA', 'مصر']),
+  authors: [{ name: CONFIG.brand.name }],
+  creator: CONFIG.brand.name,
+  publisher: CONFIG.brand.name,
   robots: {
     index: true,
     follow: true,
@@ -31,30 +29,30 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    locale: 'ar_EG',
-    url: siteUrl,
-    siteName: 'SERAG MEDIA',
-    title: 'SERAG MEDIA — إدارة إعلام احترافية في مصر',
-    description: 'شركة مصرية متخصصة في التسويق الإلكتروني وإدارة السوشيال ميديا. بنساعد العلامات التجارية تكبر وتوصل لجمهورها.',
+    locale: CONFIG.seo.locale,
+    url: CONFIG.domain,
+    siteName: CONFIG.brand.name,
+    title: CONFIG.seo.defaultTitle,
+    description: CONFIG.seo.description,
     images: [
       {
         url: '/og-image.svg',
         width: 1200,
         height: 630,
-        alt: 'SERAG MEDIA',
+        alt: CONFIG.brand.name,
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SERAG MEDIA — إدارة إعلام احترافية في مصر',
-    description: 'خدماتنا: إدارة السوشيال ميديا، إنشاء المحتوى، الإعلانات المدفوعة، توثيق تيك توك.',
+    title: CONFIG.seo.defaultTitle,
+    description: CONFIG.seo.description,
     images: ['/og-image.svg'],
   },
   icons: {
     icon: '/favicon.svg',
     shortcut: '/favicon.svg',
-    apple: '/apple-touch-icon.png',
+    apple: '/favicon.svg',
   },
   manifest: '/site.webmanifest',
   verification: {

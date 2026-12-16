@@ -233,7 +233,7 @@ export default function Home() {
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {CONFIG.services.map((service, index) => (
+            {CONFIG.services.map((service, index: number) => (
               <motion.div key={service.id} initial={{ opacity: 1, y: 0 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-50px' }} transition={{ delay: index * 0.1 }}>
                 <Card className="h-full border border-gray-200 hover:shadow-lg transition-shadow border-l-4 border-l-black">
                   <CardHeader>
@@ -248,7 +248,7 @@ export default function Home() {
                   <CardContent>
                     <p className="text-gray-600 mb-4">{service.description}</p>
                     <ul className="space-y-2">
-                      {service.features.map((feature) => (
+                      {service.features.map((feature: string) => (
                         <li key={feature} className="flex items-start gap-2 text-sm text-gray-600">
                           <CheckCircle2 className="w-4 h-4 text-black flex-shrink-0 mt-0.5" />
                           <span>{feature}</span>

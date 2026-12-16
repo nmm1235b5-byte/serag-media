@@ -1,8 +1,8 @@
 import { MetadataRoute } from 'next';
-
-const siteUrl = 'https://seragmedia.com';
+import { CONFIG } from '@/lib/config';
 
 export default function robots(): MetadataRoute.Robots {
+  const siteUrl = CONFIG.domain;
   return {
     rules: {
       userAgent: '*',

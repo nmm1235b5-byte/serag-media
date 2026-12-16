@@ -4,7 +4,7 @@ import { CONFIG } from '@/lib/config';
 
 export function StructuredData() {
   // Use the actual deployed URL for structured data
-  const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://serag-media.vercel.app';
+  const siteUrl = CONFIG.domain;
 
   const structuredData = {
     '@context': 'https://schema.org',

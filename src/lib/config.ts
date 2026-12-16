@@ -1,4 +1,11 @@
+// Central domain configuration - change here to update all references
+// Default: 'https://serag-media.vercel.app' (env-driven, not hardcoded)
+// Update to 'https://seragmedia.com' after confirming domain connection
+const domain: string = process.env.NEXT_PUBLIC_SITE_URL || 'https://serag-media.vercel.app';
+
 export const CONFIG = {
+  domain,
+
   brand: {
     name: 'SERAG MEDIA',
     tagline: 'إدارة إعلام احترافية لخدماتك الرقمية',
@@ -28,7 +35,7 @@ export const CONFIG = {
     defaultTitle: 'SERAG MEDIA — إدارة إعلام احترافية',
     titleTemplate: '%s | SERAG MEDIA',
     description: 'شركة SERAG MEDIA لإدارة السوشيال ميديا وإنشاء المحتوى وحلول التسويق الرقمي في مصر. خدمات: إدارة الحسابات، الوصول والانتشار، توثيق تيك توك، مشاركة انستغرام.',
-    siteUrl: 'https://seragmedia.com',
+    siteUrl: domain,
     locale: 'ar_EG',
   },
   services: [
@@ -93,7 +100,7 @@ export const CONFIG = {
         'قوالب محتوى عالية القابلية للمشاركة',
         'استراتيجيات تحفيز: مسابقات، UGC، Save prompts',
         'تحسين الكابتشن والهاشتاجات للاكتشاف',
-        'التعاون مع مايكرو إنفلونسرز ذات صلة',
+        'التعاون с مايكرو إنفلونسرز ذات صلة',
         'تقارير معدل المشاركة والانتشار العضوي',
       ],
     },
@@ -123,9 +130,9 @@ export const CONFIG = {
   ],
 } as const;
 
-export type Config = typeof CONFIG;
-
-export function getWhatsAppUrl(message?: string): string {
-  const base = `https://wa.me/${CONFIG.contact.whatsapp.replace('+', '')}`;
-  return message ? `${base}?text=${encodeURIComponent(message)}` : base;
+export function getWhatsAppUrl(message: string): string {
+  const digits = CONFIG.contact.whatsapp.replace(/[^0-9]/g, '');
+  return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
 }
+
+export type Config = typeof CONFIG;
