@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     description: 'شركة مصرية متخصصة في التسويق الإلكتروني وإدارة السوشيال ميديا. بنساعد العلامات التجارية تكبر وتوصل لجمهورها.',
     images: [
       {
-        url: '/og-image.png',
+        url: '/og-image.svg',
         width: 1200,
         height: 630,
         alt: 'SERAG MEDIA',
@@ -48,12 +48,12 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'SERAG MEDIA — إدارة إعلام احترافية في مصر',
     description: 'خدماتنا: إدارة السوشيال ميديا، إنشاء المحتوى، الإعلانات المدفوعة، توثيق تيك توك.',
-    images: ['/og-image.png'],
+    images: ['/og-image.svg'],
   },
   icons: {
-    icon: '/favicon.ico',
-    shortcut: '/favicon-16x16.png',
-    apple: '/apple-touch-icon.png',
+    icon: '/favicon.svg',
+    shortcut: '/favicon.svg',
+    apple: '/favicon.svg',
   },
   manifest: '/site.webmanifest',
   verification: {

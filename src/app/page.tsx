@@ -32,7 +32,7 @@ export default function Home() {
   const phoneUrl = `tel:${CONFIG.contact.phone}`;
 
   return (
-    <div className="flex flex-col min-h-screen bg-gray-50">
+    <div className="flex flex-col min-h-screen bg-brand-off-white">
       {/* Top Bar */}
       <div className="bg-black text-white py-2 hidden md:block">
         <Container className="flex items-center justify-between">
@@ -67,35 +67,8 @@ export default function Home() {
         </Container>
       </div>
 
-      {/* Main Header */}
-      <header className="bg-white border-b border-gray-200 sticky top-0 z-40">
-        <Container className="py-4">
-          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-            <div className="flex items-center gap-4">
-              <div className="w-12 h-12 rounded-lg bg-black flex items-center justify-center">
-                <span className="text-white font-bold text-xl">SERAG</span>
-              </div>
-              <div>
-                <h1 className="text-xl font-bold text-black">SERAG MEDIA</h1>
-                <p className="text-sm text-gray-500">{CONFIG.brand.category}</p>
-              </div>
-            </div>
-            <div className="flex flex-col sm:flex-row items-start sm:items-center gap-3 w-full sm:w-auto">
-              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-primary w-full sm:w-auto flex items-center justify-center gap-2">
-                <MessageSquare className="w-4 h-4" />
-                تواصل واتساب
-              </a>
-              <a href={facebookUrl} target="_blank" rel="noopener noreferrer" className="btn-secondary w-full sm:w-auto flex items-center justify-center gap-2">
-                <Facebook className="w-4 h-4" />
-                فيسبوك
-              </a>
-            </div>
-          </div>
-        </Container>
-      </header>
-
       {/* Hero / Company Overview */}
-      <section className="bg-white py-12 md:py-16">
+      <section id="overview" className="bg-white py-12 md:py-16">
         <Container>
           <div className="grid lg:grid-cols-3 gap-8">
             {/* Main Info */}
@@ -230,7 +203,7 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section className="bg-gray-50 py-16 md:py-20">
+      <section id="services" className="bg-gray-50 py-16 md:py-20">
         <Container>
           <div className="text-center max-w-3xl mx-auto mb-12">
             <h2 className="text-2xl md:text-3xl font-bold text-black mb-4">خدماتنا</h2>
@@ -272,7 +245,7 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section className="bg-white py-16 md:py-20">
+      <section id="about" className="bg-white py-16 md:py-20">
         <Container>
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -316,7 +289,7 @@ export default function Home() {
       </section>
 
       {/* Team Section */}
-      <section className="bg-gray-50 py-16 md:py-20">
+      <section id="team" className="bg-gray-50 py-16 md:py-20">
         <Container>
           <div className="text-center max-w-3xl mx-auto mb-12">
             <h2 className="text-2xl md:text-3xl font-bold text-black mb-4">فريق العمل</h2>
@@ -345,7 +318,7 @@ export default function Home() {
       </section>
 
       {/* Testimonials */}
-      <section className="bg-white py-16 md:py-20">
+      <section id="testimonials" className="bg-white py-16 md:py-20">
         <Container>
           <div className="text-center max-w-3xl mx-auto mb-12">
             <h2 className="text-2xl md:text-3xl font-bold text-black mb-4">آراء العملاء</h2>
@@ -381,7 +354,7 @@ export default function Home() {
       </section>
 
       {/* Clients */}
-      <section className="bg-gray-50 py-16 md:py-20">
+      <section id="clients" className="bg-gray-50 py-16 md:py-20">
         <Container>
           <div className="text-center max-w-3xl mx-auto mb-12">
             <h2 className="text-2xl md:text-3xl font-bold text-black mb-4">بعض العملاء اللي اشتغلنا معاهم</h2>
@@ -404,7 +377,7 @@ export default function Home() {
       </section>
 
       {/* FAQ */}
-      <section className="bg-white py-16 md:py-20">
+      <section id="faq" className="bg-white py-16 md:py-20">
         <Container>
           <div className="text-center max-w-3xl mx-auto mb-12">
             <h2 className="text-2xl md:text-3xl font-bold text-black mb-4">الأسئلة الشائعة</h2>
@@ -434,7 +407,7 @@ export default function Home() {
       </section>
 
       {/* Footer CTA */}
-      <section className="bg-black text-white py-16 md:py-20">
+      <section id="contact" className="bg-black text-white py-16 md:py-20">
         <Container className="text-center">
           <h2 className="text-2xl md:text-3xl font-bold mb-6">مستعد تبدأ معانا؟</h2>
           <p className="text-gray-400 max-w-2xl mx-auto mb-8 text-lg">خلينا نتكلم عن مشروعك ونشوف إزاي نقدر نساعدك تكبر</p>
@@ -454,50 +427,6 @@ export default function Home() {
           </div>
         </Container>
       </section>
-
-      {/* Footer */}
-      <footer className="bg-gray-900 text-white py-12">
-        <Container>
-          <div className="grid md:grid-cols-4 gap-8 mb-8">
-            <div className="md:col-span-2">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-lg bg-white flex items-center justify-center">
-                  <span className="text-black font-bold text-lg">SERAG</span>
-                </div>
-                <span className="text-xl font-bold">SERAG MEDIA</span>
-              </div>
-              <p className="text-gray-400 max-w-xs">شركة مصرية متخصصة في التسويق الإلكتروني وإدارة السوشيال ميديا. بنساعد العلامات التجارية تكبر وتوصل لجمهورها.</p>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">روابط سريعة</h4>
-              <ul className="space-y-2 text-gray-400">
-                <li><a href="#services" className="hover:text-white transition-colors">خدماتنا</a></li>
-                <li><a href="#about" className="hover:text-white transition-colors">عن الشركة</a></li>
-                <li><a href="#team" className="hover:text-white transition-colors">الفريق</a></li>
-                <li><a href="#testimonials" className="hover:text-white transition-colors">آراء العملاء</a></li>
-                <li><a href="#faq" className="hover:text-white transition-colors">الأسئلة الشائعة</a></li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">تواصل معانا</h4>
-              <ul className="space-y-2 text-gray-400">
-                <li className="flex items-center gap-2"><Phone className="w-4 h-4" /> {CONFIG.contact.phone}</li>
-                <li className="flex items-center gap-2"><Mail className="w-4 h-4" /> {CONFIG.contact.email}</li>
-                <li className="flex items-center gap-2"><MapPin className="w-4 h-4" /> {CONFIG.contact.city}، {CONFIG.contact.address}</li>
-              </ul>
-            </div>
-          </div>
-          <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-gray-500 text-sm">© {new Date().getFullYear()} SERAG MEDIA. جميع الحقوق محفوظة.</p>
-            <div className="flex items-center gap-6">
-              <a href={facebookUrl} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="فيسبوك"><Facebook className="w-5 h-5" /></a>
-              <a href={CONFIG.social.instagram} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="انستغرام"><Instagram className="w-5 h-5" /></a>
-              <a href={CONFIG.social.linkedin} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="لينكد إن"><Linkedin className="w-5 h-5" /></a>
-              <a href={CONFIG.social.youtube} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors" aria-label="يوتيوب"><Youtube className="w-5 h-5" /></a>
-            </div>
-          </div>
-        </Container>
-      </footer>
     </div>
   );
 }

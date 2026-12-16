@@ -90,9 +90,11 @@ export const Footer = forwardRef<HTMLDivElement, FooterProps>(
             <div>
               <h4 className="font-semibold text-heading-sm mb-4">روابط سريعة</h4>
               <ul className="space-y-3 text-gray-300">
-                <li><Link href="#about" className="hover:text-brand-black transition-colors">من نحن</Link></li>
-                <li><Link href="#portfolio" className="hover:text-brand-black transition-colors">أعمالنا</Link></li>
-                <li><Link href="#why-us" className="hover:text-brand-black transition-colors">لماذا نحن</Link></li>
+                <li><Link href="#overview" className="hover:text-brand-black transition-colors">نبذة عن الشركة</Link></li>
+                <li><Link href="#services" className="hover:text-brand-black transition-colors">خدماتنا</Link></li>
+                <li><Link href="#about" className="hover:text-brand-black transition-colors">عن الشركة</Link></li>
+                <li><Link href="#team" className="hover:text-brand-black transition-colors">الفريق</Link></li>
+                <li><Link href="#testimonials" className="hover:text-brand-black transition-colors">آراء العملاء</Link></li>
                 <li><Link href="#faq" className="hover:text-brand-black transition-colors">الأسئلة الشائعة</Link></li>
                 <li><Link href="#contact" className="hover:text-brand-black transition-colors">تواصل معنا</Link></li>
               </ul>

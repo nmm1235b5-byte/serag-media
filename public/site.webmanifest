@@ -1,0 +1,19 @@
+{
+  "name": "SERAG MEDIA",
+  "short_name": "SERAG MEDIA",
+  "description": "شركة SERAG MEDIA المصرية المتخصصة في إدارة السوشيال ميديا، صناعة المحتوى، الإعلانات المدفوعة، توثيق تيك توك، وزيادة الوصول والانتشار.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "ar",
+  "dir": "rtl"
+}

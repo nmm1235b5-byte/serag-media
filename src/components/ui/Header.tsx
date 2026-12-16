@@ -7,10 +7,10 @@ import { Menu, X, ChevronDown } from 'lucide-react';
 import Link from 'next/link';
 
 const navItems = [
-  { href: '#services', label: 'الخدمات' },
-  { href: '#portfolio', label: 'أعمالنا' },
-  { href: '#about', label: 'من نحن' },
-  { href: '#why-us', label: 'لماذا نحن' },
+  { href: '#services', label: 'خدماتنا' },
+  { href: '#about', label: 'عن الشركة' },
+  { href: '#team', label: 'الفريق' },
+  { href: '#testimonials', label: 'آراء العملاء' },
   { href: '#faq', label: 'الأسئلة' },
   { href: '#contact', label: 'تواصل' },
 ];

@@ -88,7 +88,7 @@ export const CONFIG = {
       id: 'instagram-shares',
       name: 'زيادة المشاركة والانتشار (Instagram Shares)',
       description: 'بنصمم محتوى بيستفز الناس يعملوا Share و Save، بننفذ مسابقات وتحديات، وبنخلي محتواك ينتشر عضوياً من غير فلوس إعلانات زيادة.',
-      icon: 'Share2',
+      icon: 'Share',
       features: [
         'قوالب محتوى عالية القابلية للمشاركة',
         'استراتيجيات تحفيز: مسابقات، UGC، Save prompts',
