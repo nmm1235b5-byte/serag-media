@@ -30,7 +30,7 @@ export const Footer = forwardRef<HTMLDivElement, FooterProps>(
                 href="/"
                 className="text-2xl font-bold tracking-tight text-white no-underline block mb-4"
               >
-                <span className="text-brand-black">SERAG</span> MEDIA
+                <span className="text-white">SERAG</span> MEDIA
               </Link>
               <p className="text-gray-400 text-body-md leading-relaxed mb-6">
                 وكالتك الإعلامية الشريكة للنمو والانتشار على منصات التواصل الاجتماعي.
@@ -41,7 +41,7 @@ export const Footer = forwardRef<HTMLDivElement, FooterProps>(
                   href={CONFIG.social.facebook}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-black transition-colors"
+                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white hover:text-black transition-colors"
                   aria-label="Facebook"
                 >
                   <Facebook className="w-5 h-5" />
@@ -50,7 +50,7 @@ export const Footer = forwardRef<HTMLDivElement, FooterProps>(
                   href={CONFIG.social.instagram}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-black transition-colors"
+                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white hover:text-black transition-colors"
                   aria-label="Instagram"
                 >
                   <Instagram className="w-5 h-5" />
@@ -59,7 +59,7 @@ export const Footer = forwardRef<HTMLDivElement, FooterProps>(
                   href={CONFIG.social.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-black transition-colors"
+                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white hover:text-black transition-colors"
                   aria-label="LinkedIn"
                 >
                   <Linkedin className="w-5 h-5" />
@@ -68,7 +68,7 @@ export const Footer = forwardRef<HTMLDivElement, FooterProps>(
                   href={CONFIG.social.youtube}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-black transition-colors"
+                  className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white hover:text-black transition-colors"
                   aria-label="YouTube"
                 >
                   <Youtube className="w-5 h-5" />
@@ -79,24 +79,24 @@ export const Footer = forwardRef<HTMLDivElement, FooterProps>(
             <div>
               <h4 className="font-semibold text-heading-sm mb-4">خدماتنا</h4>
               <ul className="space-y-3 text-gray-300">
-                <li><Link href="#services" className="hover:text-brand-black transition-colors">إدارة السوشيال ميديا</Link></li>
-                <li><Link href="#services" className="hover:text-brand-black transition-colors">إنشاء المحتوى والتسويق</Link></li>
-                <li><Link href="#services" className="hover:text-brand-black transition-colors">خدمات الوصول والانتشار (Reach)</Link></li>
-                <li><Link href="#services" className="hover:text-brand-black transition-colors">مشاركة انستغرام (Instagram Shares)</Link></li>
-                <li><Link href="#services" className="hover:text-brand-black transition-colors">توثيق تيك توك (TikTok Verification)</Link></li>
+                <li><Link href="#services" className="hover:text-white transition-colors">إدارة السوشيال ميديا</Link></li>
+                <li><Link href="#services" className="hover:text-white transition-colors">إنشاء المحتوى والتسويق</Link></li>
+                <li><Link href="#services" className="hover:text-white transition-colors">خدمات الوصول والانتشار (Reach)</Link></li>
+                <li><Link href="#services" className="hover:text-white transition-colors">مشاركة انستغرام (Instagram Shares)</Link></li>
+                <li><Link href="#services" className="hover:text-white transition-colors">توثيق تيك توك (TikTok Verification)</Link></li>
               </ul>
             </div>
 
             <div>
               <h4 className="font-semibold text-heading-sm mb-4">روابط سريعة</h4>
               <ul className="space-y-3 text-gray-300">
-                <li><Link href="#overview" className="hover:text-brand-black transition-colors">نبذة عن الشركة</Link></li>
-                <li><Link href="#services" className="hover:text-brand-black transition-colors">خدماتنا</Link></li>
-                <li><Link href="#about" className="hover:text-brand-black transition-colors">عن الشركة</Link></li>
-                <li><Link href="#team" className="hover:text-brand-black transition-colors">الفريق</Link></li>
-                <li><Link href="#testimonials" className="hover:text-brand-black transition-colors">آراء العملاء</Link></li>
-                <li><Link href="#faq" className="hover:text-brand-black transition-colors">الأسئلة الشائعة</Link></li>
-                <li><Link href="#contact" className="hover:text-brand-black transition-colors">تواصل معنا</Link></li>
+                <li><Link href="#overview" className="hover:text-white transition-colors">نبذة عن الشركة</Link></li>
+                <li><Link href="#services" className="hover:text-white transition-colors">خدماتنا</Link></li>
+                <li><Link href="#about" className="hover:text-white transition-colors">عن الشركة</Link></li>
+                <li><Link href="#team" className="hover:text-white transition-colors">الفريق</Link></li>
+                <li><Link href="#testimonials" className="hover:text-white transition-colors">آراء العملاء</Link></li>
+                <li><Link href="#faq" className="hover:text-white transition-colors">الأسئلة الشائعة</Link></li>
+                <li><Link href="#contact" className="hover:text-white transition-colors">تواصل معنا</Link></li>
               </ul>
             </div>
 
@@ -104,18 +104,18 @@ export const Footer = forwardRef<HTMLDivElement, FooterProps>(
               <h4 className="font-semibold text-heading-sm mb-4">تواصل معنا</h4>
               <ul className="space-y-3 text-gray-300">
                 <li className="flex items-center gap-3">
-                  <Mail className="w-5 h-5 text-brand-black flex-shrink-0" />
-                  <a href={`mailto:${CONFIG.contact.email}`} className="hover:text-brand-black transition-colors">{CONFIG.contact.email}</a>
+                  <Mail className="w-5 h-5 text-white flex-shrink-0" />
+                  <a href={`mailto:${CONFIG.contact.email}`} className="hover:text-white transition-colors">{CONFIG.contact.email}</a>
                 </li>
                 <li className="flex items-center gap-3">
-                  <Phone className="w-5 h-5 text-brand-black flex-shrink-0" />
-                  <a href={getWhatsAppUrl('مرحباً، أود الاستفسار عن خدماتكم')} className="hover:text-brand-black transition-colors">
+                  <Phone className="w-5 h-5 text-white flex-shrink-0" />
+                  <a href={getWhatsAppUrl('مرحباً، أود الاستفسار عن خدماتكم')} className="hover:text-white transition-colors">
                     {CONFIG.contact.whatsapp} (واتساب)
                   </a>
                 </li>
                 <li className="flex items-center gap-3">
-                  <MapPin className="w-5 h-5 text-brand-black flex-shrink-0" />
-                  <span className="hover:text-brand-black transition-colors">{CONFIG.contact.address}</span>
+                  <MapPin className="w-5 h-5 text-white flex-shrink-0" />
+                  <span className="hover:text-white transition-colors">{CONFIG.contact.address}</span>
                 </li>
               </ul>
             </div>
@@ -127,7 +127,7 @@ export const Footer = forwardRef<HTMLDivElement, FooterProps>(
             </p>
             <a
               href="#"
-              className="flex items-center gap-2 text-gray-400 hover:text-brand-black transition-colors text-body-sm"
+              className="flex items-center gap-2 text-gray-400 hover:text-white transition-colors text-body-sm"
             >
               <ArrowUpRight className="w-4 h-4" />
               العودة للأعلى

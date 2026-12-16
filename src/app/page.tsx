@@ -148,23 +148,23 @@ export default function Home() {
                 <h3 className="text-lg font-semibold text-black mb-4">روابط الشركة</h3>
                 <div className="flex flex-wrap gap-3">
                   <a href={facebookUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-gray-100 rounded-lg hover:bg-gray-200 transition-colors">
-                    <Facebook className="w-5 h-5 text-blue-600" />
+                    <Facebook className="w-5 h-5 text-black" />
                     <span className="text-sm font-medium text-gray-700">الصفحة الرسمية على فيسبوك</span>
                   </a>
                   <a href={CONFIG.social.facebookPersonal} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-gray-100 rounded-lg hover:bg-gray-200 transition-colors">
-                    <Facebook className="w-5 h-5 text-blue-600" />
+                    <Facebook className="w-5 h-5 text-black" />
                     <span className="text-sm font-medium text-gray-700">الحساب الشخصي للمؤسس</span>
                   </a>
                   <a href={CONFIG.social.instagram} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-gray-100 rounded-lg hover:bg-gray-200 transition-colors">
-                    <Instagram className="w-5 h-5 text-pink-600" />
+                    <Instagram className="w-5 h-5 text-black" />
                     <span className="text-sm font-medium text-gray-700">انستغرام</span>
                   </a>
                   <a href={CONFIG.social.linkedin} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-gray-100 rounded-lg hover:bg-gray-200 transition-colors">
-                    <Linkedin className="w-5 h-5 text-blue-700" />
+                    <Linkedin className="w-5 h-5 text-black" />
                     <span className="text-sm font-medium text-gray-700">لينكد إن</span>
                   </a>
                   <a href={CONFIG.social.youtube} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-gray-100 rounded-lg hover:bg-gray-200 transition-colors">
-                    <Youtube className="w-5 h-5 text-red-600" />
+                    <Youtube className="w-5 h-5 text-black" />
                     <span className="text-sm font-medium text-gray-700">يوتيوب</span>
                   </a>
                 </div>
@@ -176,7 +176,7 @@ export default function Home() {
               {/* Quick Contact Actions */}
               <div className="bg-black text-white rounded-xl p-6 sticky top-24">
                 <h3 className="font-semibold text-lg mb-4">تواصل معانا دلوقتي</h3>
-                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="block w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-4 rounded-lg text-center mb-3 transition-colors flex items-center justify-center gap-2">
+                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="block w-full bg-brand-black hover:bg-gray-800 text-white font-semibold py-3 px-4 rounded-lg text-center mb-3 transition-colors flex items-center justify-center gap-2">
                   <MessageSquare className="w-5 h-5" />
                   راسلنا على واتساب
                 </a>
@@ -360,7 +360,7 @@ export default function Home() {
                   <CardContent className="pt-6">
                     <div className="flex gap-1 mb-4">
                       {[1, 2, 3, 4, 5].map((star) => (
-                        <Star key={star} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
+                        <Star key={star} className="w-5 h-5 text-black" />
                       ))}
                     </div>
                     <p className="text-gray-600 mb-6 leading-relaxed">"{testimonial.content}"</p>
@@ -440,7 +440,7 @@ export default function Home() {
           <h2 className="text-2xl md:text-3xl font-bold mb-6">مستعد تبدأ معانا؟</h2>
           <p className="text-gray-400 max-w-2xl mx-auto mb-8 text-lg">خلينا نتكلم عن مشروعك ونشوف إزاي نقدر نساعدك تكبر</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-primary bg-green-600 hover:bg-green-700">
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
               <MessageSquare className="w-4 h-4" />
               تواصل واتساب
             </a>
