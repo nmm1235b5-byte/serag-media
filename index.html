@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>SERAG MEDIA</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+    * { box-sizing: border-box; }
+    :root {
+      --primary-red: #C80000;
+      --black: #1A1A1A;
+      --off-white: #FAFAFA;
+    }
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background-color: var(--off-white);
+      color: var(--black);
+      margin: 0;
+      padding: 0;
+      line-height: 1.7;
+    }
+    header {
+      background-color: var(--primary-red);
+      color: white;
+      padding: 1.5rem 2rem;
+    }
+    header .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding-top: 3rem;
+      border-top: 1px solid #eee;
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+      color: var(--primary-red);
+      margin-bottom: 0.5rem;
+    }
+    .hero p {
+      color: #555;
+      font-size: 1.1rem;
+    }
+    .section {
+      background: white;
+      margin-bottom: 2rem;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    .section h2 {
+      color: var(--primary-red);
+      margin-top: 0;
+      font-size: 1.5rem;
+    }
+    .features {
+      margin-top: 1.5rem;
+    }
+    .features li {
+      margin-bottom: 0.8rem;
+      padding-right: 1.5rem;
+      position: relative;
+    }
+    .features li::before {
+      content: '✓';
+      position: absolute;
+      right: 0;
+      color: var(--primary-red);
+    }
+    .btn {
+      display: inline-block;
+      background-color: var(--primary-red);
+      color: white;
+      padding: 0.8rem 1.5rem;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 1rem;
+      font-weight: 600;
+    }
+    .footer {
+      text-align: center;
+      padding: 2rem;
+      color: #777;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      header .logo { font-size: 1.4rem; }
+      .hero h1 { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">SERAG MEDIA</div>
+  </header>
+
+  <div class="container">
+    <div class="hero">
+      <h1>إدارة إعلام احترافية</h1>
+      <p>محتوى إبداعي وحلول سوشيال ميديا استراتيجية</p>
+      <a href="#" class="btn">أعمالنا</a>
+    </div>
+
+    <div class="section">
+      <h2>خدماتنا</h2>
+      <ul class="features">
+        <li>هوية بصرية (أحمر / أسود / أوف وايت)</li>
+        <li>مونتاج فيديو وموشن جرافيك</li>
+        <li>استراتيجية وإدارة سوشيال ميديا</li>
+        <li>إنتاج صوتي احترافي</li>
+        <li>محتوى عربي RTL بخط نظيف ومنضبط</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>طريقة عملنا</h2>
+      <p>نصنع محتوى فيديو احترافي بمونتاج دقيق، هوية بصرية ثابتة، وجرافيك يتحرك بالكلمة بالضبط. لا سلايدات، لا قوالب مستهلكة — محتوى أصيل يحمل بصمة SERAG MEDIA.</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 SERAG MEDIA · جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>
